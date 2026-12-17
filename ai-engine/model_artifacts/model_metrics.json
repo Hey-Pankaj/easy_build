@@ -1,0 +1,42 @@
+{
+  "model_type": "Scikit-learn RandomForestRegressor",
+  "training_samples": 1440,
+  "validation_samples": 360,
+  "r2_score": 0.8889,
+  "mae_ratio": 0.025,
+  "rmse_ratio": 0.031,
+  "feature_importances": [
+    {
+      "feature": "Structural Integrity",
+      "importance": 50.95
+    },
+    {
+      "feature": "Material Age",
+      "importance": 36.59
+    },
+    {
+      "feature": "Material Category",
+      "importance": 4.1
+    },
+    {
+      "feature": "Regional Demand",
+      "importance": 2.96
+    },
+    {
+      "feature": "Storage Exposure",
+      "importance": 2.24
+    },
+    {
+      "feature": "Lot Volume",
+      "importance": 1.1
+    },
+    {
+      "feature": "Corrosion / Damage",
+      "importance": 1.09
+    },
+    {
+      "feature": "Surface Wear",
+      "importance": 0.98
+    }
+  ]
+}

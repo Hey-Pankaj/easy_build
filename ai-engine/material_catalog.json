@@ -1,0 +1,105 @@
+{
+  "structural_steel": {
+    "label": "Structural Steel Beams",
+    "default_unit": "tons",
+    "virgin_unit_price": 1150.0,
+    "co2_kg_per_unit": 1850.0,
+    "retention_base": 0.78,
+    "yolo_aliases": ["steel", "beam", "metal", "girder", "ibeam"],
+    "description": "I-beams, H-sections, trusses, and plate girders eligible for structural certification.",
+    "sample": {
+      "key": "steel-beams",
+      "filename": "sample-steel-beams.jpg",
+      "quantity": 14,
+      "ageYears": 1.5,
+      "exposureLevel": "outdoor_tarped",
+      "description": "Surplus wide-flange beams from commercial podium deck."
+    }
+  },
+  "rebar": {
+    "label": "Reinforcement Rebar",
+    "default_unit": "tons",
+    "virgin_unit_price": 920.0,
+    "co2_kg_per_unit": 1620.0,
+    "retention_base": 0.74,
+    "yolo_aliases": ["rebar", "rod", "bar"],
+    "description": "Surplus TMT deformed bars, dowel bundles, and mesh reinforcement.",
+    "sample": {
+      "key": "rebar-bundle",
+      "filename": "sample-rebar-bundle.jpg",
+      "quantity": 9.5,
+      "ageYears": 3.1,
+      "exposureLevel": "outdoor_exposed",
+      "description": "Cut-to-length high-yield deformed steel bars with light surface oxidation."
+    }
+  },
+  "bricks_masonry": {
+    "label": "Clay Bricks & Masonry",
+    "default_unit": "units",
+    "virgin_unit_price": 0.72,
+    "co2_kg_per_unit": 0.48,
+    "retention_base": 0.68,
+    "yolo_aliases": ["brick", "masonry", "clay"],
+    "description": "Palletized facing bricks, wire-cut clay bricks, and reclaimed masonry units.",
+    "sample": {
+      "key": "clay-bricks",
+      "filename": "sample-clay-bricks.jpg",
+      "quantity": 4500,
+      "ageYears": 0.8,
+      "exposureLevel": "indoor_covered",
+      "description": "Palletized unused red facing bricks from facade phase."
+    }
+  },
+  "timber_formwork": {
+    "label": "Timber & Formwork Planks",
+    "default_unit": "sq.m",
+    "virgin_unit_price": 34.0,
+    "co2_kg_per_unit": 14.5,
+    "retention_base": 0.64,
+    "yolo_aliases": ["wood", "timber", "lumber", "plywood", "plank"],
+    "description": "Structural shuttering ply, battens, LVL beams, and framing timber.",
+    "sample": {
+      "key": "timber-formwork",
+      "filename": "sample-timber-planks.jpg",
+      "quantity": 180,
+      "ageYears": 2.2,
+      "exposureLevel": "outdoor_tarped",
+      "description": "Reclaimable structural shuttering planks after 2 pours."
+    }
+  },
+  "concrete_blocks": {
+    "label": "Precast & AAC Blocks",
+    "default_unit": "units",
+    "virgin_unit_price": 3.8,
+    "co2_kg_per_unit": 2.9,
+    "retention_base": 0.62,
+    "yolo_aliases": ["concrete", "block", "aac", "cinder"],
+    "description": "Lightweight AAC partition blocks, hollow concrete masonry, and curbstones.",
+    "sample": {
+      "key": "concrete-blocks",
+      "filename": "sample-concrete-blocks.jpg",
+      "quantity": 1200,
+      "ageYears": 1.0,
+      "exposureLevel": "indoor_covered",
+      "description": "Leftover lightweight autoclaved aerated concrete masonry blocks."
+    }
+  },
+  "piping_mep": {
+    "label": "PVC & Copper MEP Piping",
+    "default_unit": "meters",
+    "virgin_unit_price": 18.5,
+    "co2_kg_per_unit": 6.4,
+    "retention_base": 0.71,
+    "yolo_aliases": ["pipe", "pvc", "conduit", "copper"],
+    "description": "Unused Schedule-80 PVC conduits, HDPE drainage runs, and copper risers."
+  },
+  "glass_facade": {
+    "label": "Tempered Glass & Frames",
+    "default_unit": "sq.m",
+    "virgin_unit_price": 95.0,
+    "co2_kg_per_unit": 32.0,
+    "retention_base": 0.76,
+    "yolo_aliases": ["glass", "window", "panel", "aluminum"],
+    "description": "Double-glazed curtain wall panels and anodized aluminum mullions."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "reclaimbuild-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Powered Construction Material Recovery, Reusability Assessment & Resource Exchange Management System (MERN + Python AI/ML)",
+  "scripts": {
+    "dev": "concurrently -n AI,API,WEB -c cyan,blue,green \"python ai-engine/service.py\" \"npm --prefix server run dev\" \"npm --prefix frontend run dev\"",
+    "start": "npm --prefix server start",
+    "build": "npm --prefix frontend run build",
+    "install:all": "npm install && npm --prefix server install && npm --prefix frontend install",
+    "seed": "npm --prefix server run seed",
+    "train-ai": "python ai-engine/train_model.py"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

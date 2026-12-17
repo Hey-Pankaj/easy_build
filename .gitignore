@@ -1,0 +1,10 @@
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+server/.env
+__pycache__/
+*.pyc
+.venv/
+server/uploads/annotated/
+!server/uploads/samples/
