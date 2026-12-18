@@ -4,6 +4,44 @@ A full-stack **MERN + Python AI/ML** SaaS platform that helps construction organ
 
 ---
 
+## System & Workflow Flowcharts
+
+### 1. End-to-End Material Recovery & Exchange Flow
+
+```mermaid
+flowchart TD
+    A["1. Supplier Uploads Site Photo and Material Specs"] --> B["2. AI Material Scanner (POST /api/ai/assess)"]
+    B --> C["OpenCV + YOLO Adapter: Detects Region, Wear, Rust, Integrity"]
+    C --> D["Scikit-learn RandomForest: Predicts Grade (A/B/C), Price, CO2 Saved"]
+    D --> E["3. Supplier Submits Listing (Status: pending_review)"]
+    E --> F{"4. Project Manager Quality Review"}
+    F -- "Reject" --> G["Listing Rejected (rejected)"]
+    F -- "Approve" --> H["5. Listed on Marketplace (available)"]
+    H --> I["6. Buyer Submits Exchange Claim (pending_supplier)"]
+    I --> J["7. Supplier Stages Material (pending_manager)"]
+    J --> K["8. Project Manager Approves Gate Pass (approved, Inventory Reserved)"]
+    K --> L["9. Supplier Dispatches Material (in_transit)"]
+    L --> M["10. Buyer Confirms Delivery (completed, Site Tons and CO2 Credited)"]
+```
+
+### 2. High-Level MERN + AI Architecture
+
+```mermaid
+flowchart LR
+    U["React + Vite Frontend (Bootstrap 5, Chart.js)"] -->|"/api/* & JWT"| S["Node.js + Express REST API (Port 5000)"]
+    S -->|"Mongoose ODM"| DB[("MongoDB / Embedded Memory Server")]
+    S -->|"HTTP POST /assess (Port 5001)"| AI["Python Flask AI Service (service.py)"]
+    S -. "Fallback if Port 5001 Offline" .-> CLI["Python CLI Bridge (cli_predict.py)"]
+    AI --> PIP["Shared AI Pipeline (pipeline.py)"]
+    CLI --> PIP
+    PIP --> CV["OpenCV + YOLO Adapter (detector.py)"]
+    PIP --> ML["Scikit-learn Model (recovery_price_model.joblib)"]
+    CV -->|"Annotated Image"| UPL["/uploads/annotated/"]
+    S -->|"Static Assets"| UPL
+```
+
+---
+
 ## Architecture & Tech Stack
 
 ### Frontend (`frontend/`)
